@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self';">
+    <title>Image Resizer</title>
+    <link rel="stylesheet" href="Image_Resizer_Software.css">
+</head>
+<body>
+    <div class="resizer">
+        <input type="file" class="resizer_file">
+    </div>
+
+    <div class="dimensions">
+        <input type="text" class="resizer_input resizer_input_width" value="0">
+
+        <input type="text" class="resizer_input resizer_input_height" value="0">
+        
+        <label>
+            <input type="checkbox" class="resizer_aspect" checked>
+            Keep Aspect Ratio
+        </label>
+    </div>
+
+    <canvas class="resizer_canvas" width="500" height="500"></canvas>
+
+    <button class="saveImageButton">Save Image</button>
+</body>
+
+<script src="Image_Resizer_Software.js" defer></script>
+</html>
